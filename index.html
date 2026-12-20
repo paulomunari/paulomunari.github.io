@@ -9,8 +9,8 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://paulomunari.com.br/" id="can">
 <link rel="alternate" hreflang="pt-BR" href="https://paulomunari.com.br/">
-<link rel="alternate" hreflang="en" href="https://paulomunari.com.br/?lang=en">
-<link rel="alternate" hreflang="es" href="https://paulomunari.com.br/?lang=es">
+<link rel="alternate" hreflang="en" href="https://paulomunari.com.br/en/">
+<link rel="alternate" hreflang="es" href="https://paulomunari.com.br/es/">
 <link rel="alternate" hreflang="x-default" href="https://paulomunari.com.br/">
 <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
@@ -53,7 +53,7 @@ gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personali
 gtag("js",new Date());gtag("config","G-0KH0N44Y2N",{anonymize_ip:true});
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0KH0N44Y2N"></script>
-<script>var LG=(function(){var q=(location.search.match(/[?&]lang=(pt|en|es)/)||[])[1];if(q)return q;try{var s=localStorage.getItem("lingua");if(s)return s}catch(e){}return "pt"})();document.documentElement.lang=LG==="pt"?"pt-BR":LG;</script>
+<script>var LG="pt";(function(){var q=(location.search.match(/[?&]lang=(en|es)/)||[])[1];if(q)location.replace("/"+q+"/"+location.hash)})();</script>
 <script>(function(){try{var t=localStorage.getItem("tema");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"claro":"escuro";document.documentElement.dataset.tema=t}catch(e){}})()</script>
 <style>
 :root{--bg:#0b0b0c;--card:#131315;--line:#26262a;--fg:#f4f3ef;--mut:#8d8c88;--soft:#c9c8c3;--chip:#1f1f22;--acct:#c6f432;--acc:#c6f432;--hot:#ff5c39;--sky:#7c9cff;--sun:#ffd23f;--mono:ui-monospace,"Cascadia Code",Consolas,monospace}
@@ -375,10 +375,10 @@ var projetos = [
     descricao: "O que é, por que fiz e como jogar.\n\nPode ter mais de um parágrafo.",
     tags: ["C#", "Unity"],
     cor: "#ff5c39",
-    capa: "img/meujogo.png",
+    capa: "/img/meujogo.png",
     recursos: ["Roda no navegador", "Controle ou teclado", "10 fases"],
     video: "https://www.youtube.com/embed/XXXXXXXX",
-    imagens: ["img/meujogo-1.png"],
+    imagens: ["/img/meujogo-1.png"],
     demo: "https://paulomunari.com.br/demos/meujogo/",
     codigo: "https://github.com/paulomunari/meujogo",
     downloads: [
@@ -394,7 +394,7 @@ var projetos = [
     descricao: {"pt": "Desenhe a planta baixa da sua casa, veja em 3D, ande pelos cômodos e calcule materiais e custo da obra: piso, tinta, blocos, fundação, elétrica e hidráulica. Grátis, sem cadastro, no computador ou no celular.\n\nRoda inteiro no navegador, em JavaScript com three.js para o 3D, sem servidor: o projeto fica salvo no próprio aparelho e o app funciona sem internet depois da primeira visita.", "en": "Draw the floor plan of your house, see it in 3D, walk through the rooms and estimate materials and building cost: flooring, paint, blocks, foundation, electrical and plumbing. Free, no sign-up, on a computer or phone.\n\nIt runs entirely in the browser, in JavaScript with three.js for 3D, with no server: your project is saved on your own device and the app works offline after the first visit.", "es": "Dibuja el plano de tu casa, míralo en 3D, recorre los ambientes y calcula materiales y costo de la obra: piso, pintura, bloques, cimientos, electricidad y plomería. Gratis, sin registro, en la computadora o en el celular.\n\nFunciona entero en el navegador, en JavaScript con three.js para el 3D, sin servidor: el proyecto se guarda en tu propio dispositivo y la app funciona sin internet después de la primera visita."},
     tags: ["HTML", "JavaScript", "three.js", "PWA"],
     cor: "#e8833a",
-    capa: {"pt": "img/planta-baixa.jpg", "en": "img/planta-baixa-en.jpg", "es": "img/planta-baixa-es.jpg"},
+    capa: {"pt": "/img/planta-baixa.jpg", "en": "/img/planta-baixa-en.jpg", "es": "/img/planta-baixa-es.jpg"},
     recursos: {"pt": ["Planta com medidas e mais de 40 móveis que se arrumam sozinhos", "Casas prontas para começar", "3D com maquete, passeio pela casa e foto realista", "Lista de materiais com custo, da fundação à calçada", "PDF em escala e link para compartilhar", "3 idiomas e funciona sem internet"], "en": ["Floor plan with measurements and 40+ furniture pieces that arrange themselves", "Ready-made houses to start from", "3D model, house walkthrough and realistic photo", "Material list with cost, from foundation to sidewalk", "Scaled PDF and a link to share", "3 languages and works offline"], "es": ["Plano con medidas y más de 40 muebles que se acomodan solos", "Casas listas para empezar", "3D con maqueta, recorrido por la casa y foto realista", "Lista de materiales con costo, de los cimientos a la vereda", "PDF a escala y enlace para compartir", "3 idiomas y funciona sin internet"]},
     imagens: telas(["planta", "maquete", "passeio", "materiais"],"https://paulomunari.com.br/planta-baixa/img/",".jpg"),
     demo: {"pt": "https://paulomunari.com.br/planta-baixa/", "en": "https://paulomunari.com.br/planta-baixa/?lang=en", "es": "https://paulomunari.com.br/planta-baixa/?lang=es"},
@@ -416,7 +416,7 @@ var projetos = [
     },
     tags: ["HTML", "JavaScript", "Canvas"],
     cor: "#ffd23f",
-    capa: "img/vila-nova.jpg",
+    capa: "/img/vila-nova.jpg",
     recursos: {
       pt: ["Zonas residenciais, comerciais e industriais", "Carros, ônibus, pedestres e engarrafamentos", "Energia, água, serviços e impostos", "Desbloqueios por população", "Leve mesmo em cidades grandes", "Várias cidades salvas no navegador", "Funciona no PC e no celular"],
       en: ["Residential, commercial and industrial zones", "Cars, buses, pedestrians and traffic jams", "Power, water, services and taxes", "Unlocks as the population grows", "Runs smoothly even with large cities", "Multiple cities saved in the browser", "Works on desktop and mobile"],
@@ -471,7 +471,7 @@ var projetos = [
     },
     tags: ["Python", "JavaScript", "C#", "OpenAPI"],
     cor: "#38d9a9",
-    capa: {pt:"img/routedoc.jpg",en:"img/routedoc-en.jpg",es:"img/routedoc-es.jpg"},
+    capa: {pt:"/img/routedoc.jpg",en:"/img/routedoc-en.jpg",es:"/img/routedoc-es.jpg"},
     recursos: {
       pt: ["Rotas explicadas, com fluxo até o banco", "Problemas encontrados, com correção sugerida", "Mapa interligado de classes e tabelas", "Cliente HTTP com ambientes e cURL", "Testes automáticos com relatório JUnit", "Comparação de versões e breaking changes", "Banco de teste somente leitura", "Exporta para Postman e Insomnia"],
       en: ["Routes explained, with the flow down to the database", "Issues found, with suggested fixes", "Linked map of classes and tables", "HTTP client with environments and cURL", "Automated tests with JUnit reports", "Version comparison and breaking changes", "Read-only test database", "Exports to Postman and Insomnia"],
@@ -492,7 +492,7 @@ var projetos = [
     descricao: {pt:"Feito para quem presta serviço: eletricista, encanador, pintor, pedreiro, marceneiro, diarista. Você preenche cliente e itens, coloca seu logo e gera um PDF com desconto, frete, total por extenso e o QR Code Pix já com o valor. Quando o cliente paga, o recibo sai do mesmo orçamento, com o valor total ou só a entrada.\n\nFunciona no PC e no celular, pode ser instalado como app e roda sem internet. Os dados ficam só no seu navegador, com histórico, resumo do mês, catálogo de itens e backup em arquivo.",en:"Built for service providers such as electricians, plumbers, painters and cleaners. Fill in the client and items, add your logo and get a PDF with discounts, shipping, the total written out and a Pix QR code with the amount already set. When the client pays, create the receipt from the same quote, for the full amount or just the deposit.\n\nIt works on desktop and mobile, can be installed as an app and runs offline. Your data stays in your browser, with history, a monthly summary, an item catalog and file backups.\n\nThe app is in Portuguese only, since it is made for Brazil and uses Pix, the Brazilian instant payment system.",es:"Hecho para quien presta servicios: electricistas, plomeros, pintores, albañiles, carpinteros y personal de limpieza. Completas el cliente y los ítems, agregas tu logo y obtienes un PDF con descuento, envío, total en letras y el código QR de Pix con el monto ya cargado. Cuando el cliente paga, el recibo sale del mismo presupuesto, por el total o solo por el anticipo.\n\nFunciona en la PC y en el celular, se puede instalar como app y funciona sin internet. Los datos quedan solo en tu navegador, con historial, resumen del mes, catálogo de ítems y copia de seguridad en archivo.\n\nLa app está solo en portugués, porque está hecha para Brasil y usa Pix, el sistema de pagos instantáneos brasileño."},
     tags: ["HTML", "JavaScript", "PDF", "PWA"],
     cor: "#4f8ff7",
-    capa: "img/gerador-orcamento.jpg",
+    capa: "/img/gerador-orcamento.jpg",
     recursos: {pt:["PDF com logo, desconto, frete e total por extenso", "QR Code Pix e Pix copia e cola", "Envio do resumo pelo WhatsApp", "Recibo do valor total ou de uma parte, com saldo", "Histórico com busca, situação e resumo do mês", "Catálogo de itens com o último preço", "Modelos por profissão", "Instalável e funciona sem internet", "Dados salvos só no navegador"],en:["PDF with logo, discounts, shipping and total in words", "Pix QR code and copy-and-paste Pix", "Send the summary on WhatsApp", "Receipts for full or partial payments, with the balance due", "Searchable history with quote status and monthly summary", "Item catalog with the last price used", "Templates for each trade", "Installable and works offline", "Data saved only in your browser"],es:["PDF con logo, descuento, envío y total en letras", "Código QR de Pix y Pix copiar y pegar", "Envío del resumen por WhatsApp", "Recibo por el total o una parte, con el saldo", "Historial con búsqueda, estado y resumen del mes", "Catálogo de ítems con el último precio", "Plantillas por oficio", "Instalable y funciona sin internet", "Datos guardados solo en el navegador"]},
     imagens: ["https://raw.githubusercontent.com/paulomunari/gerador-orcamento/main/docs/screenshot-escuro.png", "https://raw.githubusercontent.com/paulomunari/gerador-orcamento/main/docs/screenshot-historico.png", "https://raw.githubusercontent.com/paulomunari/gerador-orcamento/main/docs/screenshot-celular.png", "https://raw.githubusercontent.com/paulomunari/gerador-orcamento/main/docs/screenshot-celular-doc.png", "https://raw.githubusercontent.com/paulomunari/gerador-orcamento/main/docs/screenshot-celular-recibo.png"],
     demo: "https://paulomunari.com.br/gerador-orcamento/",
@@ -591,7 +591,7 @@ function traduzir(){
   [].forEach.call(document.querySelectorAll("[data-i18n]"),function(e){e.innerHTML=L(e.dataset.i18n)});
   [].forEach.call(document.querySelectorAll("[data-i18n-a]"),function(e){e.dataset.i18nA.split(";").forEach(function(par){var a=par.split(":");e.setAttribute(a[0],L(a[1]))})});
   [].forEach.call(document.querySelectorAll("#lg button"),function(b){b.className=b.dataset.l===LG?"on":"";b.setAttribute("aria-pressed",b.dataset.l===LG)});
-  var url="https://paulomunari.com.br/"+(LG==="pt"?"":"?lang="+LG);
+  var url="https://paulomunari.com.br/"+(LG==="pt"?"":LG+"/");
   document.getElementById("can").href=url;
   meta('meta[name="description"]',L("desc"));meta('meta[property="og:url"]',url);
   meta('meta[property="og:title"]',L("titleCurto"));meta('meta[name="twitter:title"]',L("titleCurto"));
@@ -759,10 +759,8 @@ function evento(n,p){try{gtag("event",n,p||{})}catch(e){}}
 /* idioma */
 [].forEach.call(document.querySelectorAll("#lg button"),function(b){b.onclick=function(){
   if(b.dataset.l===LG)return; LG=b.dataset.l; try{localStorage.setItem("lingua",LG)}catch(e){}
-  history.replaceState("",document.title,location.pathname+(LG==="pt"?"":"?lang="+LG)+location.hash);
-  traduzir();faixa();filtros();render();palavra();
-  if(dlg.open)abrir(location.hash.slice(1)); else document.title=L("title");
   evento("trocar_idioma",{idioma:LG});
+  location.href="/"+(LG==="pt"?"":LG+"/")+location.hash;
 }});
 /* sugestão de idioma: oferece, nunca troca sozinho */
 (function(){var n=(navigator.language||"pt").slice(0,2),t={en:["View this site in English","No, thanks"],es:["Ver este sitio en español","No, gracias"]}[n],g=null;
