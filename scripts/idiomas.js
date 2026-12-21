@@ -127,6 +127,8 @@ function paresJson(t, lg) {
     ['"gamePlatform":["Navegador","PC","Celular"]', t.plataformas],
     ["Desenhe a planta baixa da sua casa, veja em 3D, ande pelos cômodos e calcule materiais e custo da obra: piso, tinta, blocos, fundação, elétrica e hidráulica. Grátis, sem cadastro, no computador ou no celular.", t.arqo],
     ['"url":"https://paulomunari.com.br/projetos/planta-baixa/","sameAs":"https://paulomunari.com.br/planta-baixa/"', `"url":"https://paulomunari.com.br/projetos/planta-baixa/${lg}/","sameAs":"https://paulomunari.com.br/planta-baixa/?lang=${lg}"`],
+    ["Cardápio digital grátis com pedido pelo WhatsApp, sem mensalidade e sem taxa por pedido. Os produtos ficam numa planilha do Google da própria loja.", t.bateu],
+    ['"url":"https://paulomunari.com.br/projetos/bateu-fome/","sameAs":"https://paulomunari.com.br/bateu-fome/"', `"url":"https://paulomunari.com.br/projetos/bateu-fome/${lg}/","sameAs":"https://paulomunari.com.br/bateu-fome/${lg}/"`],
     ['"Qualquer (navegador)"', `"${t.navegador}"`],
   ];
 }
@@ -148,6 +150,9 @@ function paresNoscript(t, lg) {
     ['href="/projetos/planta-baixa/"', `href="/projetos/planta-baixa/${lg}/"`],
     [": app grátis para desenhar a planta baixa, ver em 3D e calcular materiais da obra. ", t.n_arqo],
     ['<a href="/planta-baixa/">Abrir</a>', `<a href="/planta-baixa/?lang=${lg}">${t.n_abrir}</a>`],
+    ['href="/projetos/bateu-fome/"', `href="/projetos/bateu-fome/${lg}/"`],
+    [": cardápio digital grátis com pedido pelo WhatsApp. ", t.n_bateu],
+    ['<a href="/bateu-fome/">Abrir</a>', `<a href="/bateu-fome/${lg}/">${t.n_abrir}</a>`],
     [">Abrir<", `>${t.n_abrir}<`],
     [">Baixar<", `>${t.n_baixar}<`],
   ];
@@ -166,6 +171,7 @@ const T_EN = {
   genero: "City builder",
   plataformas: '"gamePlatform":["Web browser","PC","Mobile"]',
   arqo: "Draw your home's floor plan, see it in 3D, walk through the rooms and estimate materials and building costs: flooring, paint, blocks, foundation, wiring and plumbing. Free, no sign-up, on desktop or mobile.",
+  bateu: "Free digital menu with WhatsApp ordering, no monthly fee and no fee per order. Products live in a Google Sheet owned by the store. The customer menu is in Portuguese only.",
   navegador: "Any (web browser)",
   n_routedoc: ": free tool to document APIs and trace routes down to the database. ",
   n_pagFerr: "Tool page",
@@ -177,6 +183,7 @@ const T_EN = {
   n_jogar: "Play",
   n_codigo: "Code",
   n_arqo: ": free app to draw floor plans, see them in 3D and estimate building materials. ",
+  n_bateu: ": free digital menu with WhatsApp ordering (customer menu in Portuguese only). ",
   n_abrir: "Open",
   n_baixar: "Download",
 };
@@ -193,6 +200,7 @@ const T_ES = {
   genero: "Construcción de ciudades",
   plataformas: '"gamePlatform":["Navegador","Computadora","Celular"]',
   arqo: "Dibuja el plano de tu casa, mírala en 3D, recorre los ambientes y calcula materiales y costo de la obra: piso, pintura, bloques, cimientos, electricidad y plomería. Gratis, sin registro, en la computadora o en el celular.",
+  bateu: "Menú digital gratis con pedidos por WhatsApp, sin mensualidad y sin comisión por pedido. Los productos están en una hoja de cálculo de Google de la propia tienda. El menú del cliente está solo en portugués.",
   navegador: "Cualquiera (navegador)",
   n_routedoc: ": herramienta gratuita para documentar APIs y seguir las rutas hasta la base de datos. ",
   n_pagFerr: "Página de la herramienta",
@@ -204,6 +212,7 @@ const T_ES = {
   n_jogar: "Jugar",
   n_codigo: "Código",
   n_arqo: ": app gratuita para dibujar el plano de tu casa, verlo en 3D y calcular los materiales de la obra. ",
+  n_bateu: ": menú digital gratis con pedidos por WhatsApp (el menú del cliente está solo en portugués). ",
   n_abrir: "Abrir",
   n_baixar: "Descargar",
 };
