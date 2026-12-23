@@ -62,7 +62,7 @@ footer a{color:var(--mut)}
 <h1 id="t">Página não encontrada.</h1>
 <p class="lead" id="l">O endereço pode ter mudado ou ter sido digitado errado. Os projetos continuam todos aqui.</p>
 <div class="term" data-nosnippet><span class="p">$</span> cd <span id="cam">/</span><br><span class="e" id="err">bash: cd: arquivo ou diretório não encontrado</span><br><span class="m" id="dica"># tente um dos caminhos abaixo</span></div>
-<div class="cta"><a class="btn p" id="b1" href="/">← Voltar ao início</a><a class="btn" id="b2" href="/#projetos">Ver projetos</a><a class="btn" id="b3" href="https://github.com/paulomunari/paulomunari.github.io/issues">Relatar link quebrado</a></div>
+<div class="cta"><a class="btn p" id="b1" href="/">← Voltar ao início</a><a class="btn" id="b2" href="/#projetos">Ver projetos</a><a class="btn" id="b3" href="/relatar/?projeto=site">Relatar link quebrado</a></div>
 </main>
 <footer><span data-nosnippet>© 2026 Paulo Munari</span><span data-nosnippet><a href="https://github.com/paulomunari">github</a> · <a href="https://www.linkedin.com/in/paulomunari" rel="me">linkedin</a> · <a href="mailto:contato@paulomunari.com.br" id="fc">contato</a> · <a href="/termos/" id="ft">termos</a></span></footer>
 </div>
@@ -74,7 +74,7 @@ var m=p.match(/\/(en|es)(\/|$)/);if(m)l=m[1];
 var T={en:{lang:"en",title:"Page not found | Paulo Munari",t:"Page not found.",l:"The address may have changed or been mistyped. All the projects are still here.",err:"bash: cd: no such file or directory",dica:"# try one of the paths below",b1:["← Back to home","/en/"],b2:["See projects","/en/#projetos"],b3:"Report broken link",fc:"contact",ft:["terms","/termos/en/"],tg:"Toggle light and dark theme"},
 es:{lang:"es",title:"Página no encontrada | Paulo Munari",t:"Página no encontrada.",l:"La dirección pudo haber cambiado o estar mal escrita. Todos los proyectos siguen aquí.",err:"bash: cd: no existe el archivo o el directorio",dica:"# prueba uno de los caminos de abajo",b1:["← Volver al inicio","/es/"],b2:["Ver proyectos","/es/#projetos"],b3:"Reportar enlace roto",fc:"contacto",ft:["términos","/termos/es/"],tg:"Cambiar entre tema claro y oscuro"}}[l];
 if(T){document.documentElement.lang=T.lang;document.title=T.title;["t","l","err","dica"].forEach(function(k){document.getElementById(k).textContent=T[k]});
-var b1=document.getElementById("b1"),b2=document.getElementById("b2");b1.textContent=T.b1[0];b1.href=T.b1[1];b2.textContent=T.b2[0];b2.href=T.b2[1];document.getElementById("b3").textContent=T.b3;document.getElementById("fc").textContent=T.fc;var ft=document.getElementById("ft");ft.textContent=T.ft[0];ft.href=T.ft[1];
+var b1=document.getElementById("b1"),b2=document.getElementById("b2");b1.textContent=T.b1[0];b1.href=T.b1[1];b2.textContent=T.b2[0];b2.href=T.b2[1];var b3=document.getElementById("b3");b3.textContent=T.b3;b3.href="/relatar/"+T.lang+"/?projeto=site";document.getElementById("fc").textContent=T.fc;var ft=document.getElementById("ft");ft.textContent=T.ft[0];ft.href=T.ft[1];
 var tg=document.getElementById("tg");tg.setAttribute("aria-label",T.tg);tg.title=T.tg}
 document.getElementById("tg").onclick=function(){var h=document.documentElement,t=h.dataset.tema==="claro"?"escuro":"claro";h.dataset.tema=t;try{localStorage.setItem("tema",t)}catch(e){}var mt=document.querySelector('meta[name=theme-color]');if(mt)mt.content=t==="claro"?"#f6f4ee":"#0b0b0c"};
 })();

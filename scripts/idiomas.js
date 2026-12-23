@@ -78,6 +78,9 @@ function gerar(lg) {
     `<meta property="og:locale" content="${loc[lg]}">\n` +
     Object.keys(loc).filter((x) => x !== lg).map((x) => `<meta property="og:locale:alternate" content="${loc[x]}">`).join("\n"));
 
+  // página de relatar problema no mesmo idioma
+  s = troca(s, 'href="/relatar/"', `href="/relatar/${lg}/"`);
+
   // idioma fixo da página
   s = troca(s, '<script>var LG="pt";(function(){var q=(location.search.match(/[?&]lang=(en|es)/)||[])[1];if(q)location.replace("/"+q+"/"+location.hash)})();</script>',
     `<script>var LG="${lg}";try{localStorage.setItem("lingua","${lg}")}catch(e){}</script>`);
