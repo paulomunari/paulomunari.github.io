@@ -29,7 +29,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "RouteDoc", "description": "Mira cómo RouteDoc lee una API en C# o un Swagger para documentar y mapear rutas, desde el controller hasta las tablas. Capturas, funciones, descarga gratis y código.", "url": "https://paulomunari.com.br/projetos/routedoc/es/", "image": ["https://paulomunari.com.br/img/routedoc-es.jpg", "https://paulomunari.com.br/routedoc/img/es/rota.jpg", "https://paulomunari.com.br/routedoc/img/es/mapa.jpg", "https://paulomunari.com.br/routedoc/img/es/problemas.jpg"], "author": {"@type": "Person", "name": "Paulo Munari", "url": "https://paulomunari.com.br/"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "sameAs": ["https://paulomunari.com.br/routedoc/", "https://github.com/paulomunari/routedoc"], "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux (Python 3.10+)", "softwareVersion": "1.2.0", "fileSize": "1MB", "inLanguage": ["pt-BR", "en", "es"], "downloadUrl": "https://github.com/paulomunari/routedoc/releases/latest/download/RouteDoc.zip"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://paulomunari.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Proyectos", "item": "https://paulomunari.com.br/#projetos"}, {"@type": "ListItem", "position": 3, "name": "RouteDoc", "item": "https://paulomunari.com.br/projetos/routedoc/es/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "RouteDoc", "description": "Mira cómo RouteDoc lee una API en C# o un Swagger para documentar y mapear rutas, desde el controller hasta las tablas. Capturas, funciones, descarga gratis y código.", "url": "https://paulomunari.com.br/projetos/routedoc/es/", "image": ["https://paulomunari.com.br/img/routedoc-es.jpg", "https://paulomunari.com.br/routedoc/img/es/rota.jpg", "https://paulomunari.com.br/routedoc/img/es/mapa.jpg", "https://paulomunari.com.br/routedoc/img/es/problemas.jpg"], "author": {"@type": "Person", "name": "Paulo Munari", "url": "https://paulomunari.com.br/"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "sameAs": ["https://paulomunari.com.br/routedoc/", "https://github.com/paulomunari/routedoc"], "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux (Python 3.10+)", "inLanguage": ["pt-BR", "en", "es"], "downloadUrl": "https://github.com/paulomunari/routedoc/releases/latest/download/RouteDoc.zip"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://paulomunari.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Proyectos", "item": "https://paulomunari.com.br/#projetos"}, {"@type": "ListItem", "position": 3, "name": "RouteDoc", "item": "https://paulomunari.com.br/projetos/routedoc/es/"}]}]}</script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 var _c=null;try{_c=localStorage.getItem("consentimento")}catch(e){}
@@ -99,7 +99,7 @@ footer a{color:var(--mut)}
 <h1>RouteDoc<i>.</i></h1>
 <p class="lead">Una herramienta gratuita para documentar APIs y mapear rutas, entre Swagger e Insomnia: cada ruta explicada, desde el controller hasta las tablas de la base de datos.</p>
 <div class="tags"><span>Python</span><span>JavaScript</span><span>C#</span><span>OpenAPI</span></div>
-<div class="cta"><a class="btn p" href="https://github.com/paulomunari/routedoc/releases/latest/download/RouteDoc.zip" data-ev="baixar_projeto">⬇ Descargar RouteDoc<small>v1.2.0 · zip · 1 MB</small></a><a class="btn" href="https://paulomunari.com.br/routedoc/es/" data-ev="link_projeto">Ver la página del proyecto</a><a class="btn" href="https://github.com/paulomunari/routedoc" target="_blank" rel="noopener" data-ev="link_projeto">&lt;/&gt; Código en GitHub</a></div>
+<div class="cta"><a class="btn p" href="https://github.com/paulomunari/routedoc/releases/latest/download/RouteDoc.zip" data-ev="baixar_projeto">⬇ Descargar RouteDoc<small data-release>zip</small></a><a class="btn" href="https://paulomunari.com.br/routedoc/es/" data-ev="link_projeto">Ver la página del proyecto</a><a class="btn" href="https://github.com/paulomunari/routedoc" target="_blank" rel="noopener" data-ev="link_projeto">&lt;/&gt; Código en GitHub</a></div>
 <img class="capa" src="https://paulomunari.com.br/img/routedoc-es.jpg" alt="RouteDoc: Una herramienta gratuita para documentar APIs y mapear rutas, entre Swagger e Insomnia: cada ruta explicada, desde el controller hasta las tablas de la base de datos." width="1280" height="720" fetchpriority="high">
 <div class="txt"><p>RouteDoc lee el código de tu API (C#/ASP.NET Core) o un Swagger/OpenAPI y explica cada ruta en lenguaje simple: qué recibe, por dónde pasa, qué tablas lee y escribe, qué puede fallar y cómo corregirlo.</p><p>Funciona en tu computadora con Python 3.10 o más nuevo, sin instalar paquetes, y se abre en el navegador. Incluye cliente HTTP, pruebas automáticas, comparación de versiones y verificación con la base de datos de prueba, solo lectura.</p></div>
 <h2>Destacados</h2>
@@ -121,6 +121,18 @@ if(!_c)setTimeout(function(){ck.classList.add("on")},1200);
 document.getElementById("tg").onclick=function(){var h=document.documentElement,t=h.dataset.tema==="claro"?"escuro":"claro";h.dataset.tema=t;try{localStorage.setItem("tema",t)}catch(e){}};
 [].forEach.call(document.querySelectorAll(".lg a"),function(a){a.addEventListener("click",function(){try{localStorage.setItem("lingua",a.getAttribute("hreflang").slice(0,2))}catch(e){}})});
 [].forEach.call(document.querySelectorAll("[data-ev]"),function(a){a.addEventListener("click",function(){try{gtag("event",a.dataset.ev,{projeto:"routedoc",destino:a.href})}catch(e){}})});
+/* versão e tamanho do download vêm da última release; sem resposta, fica só o texto fixo */
+function versaoAtual(raiz){[].forEach.call(raiz.querySelectorAll("small[data-release]"),function(el){
+  var m=/github\.com\/([^\/]+\/[^\/]+)\/releases\/latest\/download\/(.+)$/.exec(el.parentNode.href),fixo=el.textContent; if(!m) return;
+  function mostra(r){el.textContent="v"+r.v+" · "+(r.b/1048576).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1})+" MB · "+fixo}
+  var k="release:"+m[1]+"/"+m[2];
+  try{var g=JSON.parse(sessionStorage.getItem(k)); if(g&&g.v) return mostra(g)}catch(e){}
+  fetch("https://api.github.com/repos/"+m[1]+"/releases/latest").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+    var a=d.assets.filter(function(x){return x.name===m[2]})[0], r={v:d.tag_name.replace(/^v/,""),b:a.size};
+    mostra(r); try{sessionStorage.setItem(k,JSON.stringify(r))}catch(e){}
+  }).catch(function(){});
+})}
+versaoAtual(document);
 </script>
 </body>
 </html>
